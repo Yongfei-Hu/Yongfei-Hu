@@ -2,11 +2,15 @@
 
 ### GitHub Contributions
 
-![GitHub contribution snake animation](https://raw.githubusercontent.com/Yongfei-Hu/Yongfei-Hu/output/github-contribution-grid-snake.svg)
+<a href="https://yongfei-hu.github.io/"><img src="https://img.shields.io/badge/Visit_my_website_%E2%86%97-0969DA?style=flat" width="180" alt="Visit my personal website ↗"></a>
+
+[![GitHub contribution snake animation](https://raw.githubusercontent.com/Yongfei-Hu/Yongfei-Hu/output/github-contribution-grid-snake.svg)](https://yongfei-hu.github.io/)
 
 ### GitCode Contributions
 
-![GitCode contribution snake animation](https://raw.gitcode.com/yongfei-hu/yongfei-hu/raw/output/gitcode-contribution-grid-snake.svg)
+<a href="https://gitcode.com/yongfei-hu"><img src="https://img.shields.io/badge/View_my_GitCode_%E2%86%97-167640?style=flat" width="180" alt="View my GitCode profile ↗"></a>
+
+[![GitCode contribution snake animation](https://raw.gitcode.com/yongfei-hu/yongfei-hu/raw/output/gitcode-contribution-grid-snake.svg)](https://gitcode.com/yongfei-hu)
 
 ### LeetCode 刷题热力图
 
